@@ -1,0 +1,373 @@
+
+/* HIREHUB - WORK EXPERIENCE PAGE */
+
+.workexp-page {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fc;
+  color: #172033;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* SIDEBAR */
+
+.workexp-sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  padding: 32px 20px;
+  background: #101b35;
+  display: flex;
+  flex-direction: column;
+}
+
+.workexp-sidebar h2 {
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 800;
+  margin: 0 0 45px;
+}
+
+.workexp-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.workexp-sidebar nav a {
+  color: #bdc8dc;
+  padding: 13px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.workexp-sidebar nav a:hover,
+.workexp-sidebar nav a.active {
+  background: #2864e8;
+  color: #ffffff;
+}
+
+.workexp-home {
+  color: #bdc8dc;
+  font-size: 14px;
+  margin-top: auto;
+  padding: 13px 16px;
+}
+
+.workexp-home:hover {
+  color: #ffffff;
+}
+
+/* MAIN CONTENT */
+
+.workexp-main {
+  flex: 1;
+  min-width: 0;
+  padding: 38px 45px;
+}
+
+.workexp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.workexp-header h1 {
+  color: #172033;
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.workexp-header p {
+  color: #788397;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* BUTTONS */
+
+.workexp-add-btn,
+.workexp-save-btn,
+.workexp-edit-btn {
+  border: none;
+  background: #2864e8;
+  color: #ffffff;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.workexp-add-btn:hover,
+.workexp-save-btn:hover,
+.workexp-edit-btn:hover {
+  background: #174dc4;
+  transform: translateY(-2px);
+}
+
+.workexp-cancel-btn,
+.workexp-delete-btn {
+  border: 1px solid #dce3ef;
+  background: #ffffff;
+  color: #536078;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.workexp-delete-btn {
+  color: #dc3545;
+  border-color: #f1c5ca;
+}
+
+.workexp-delete-btn:hover {
+  background: #fff0f1;
+}
+
+/* FORM CARD */
+
+.workexp-form-card,
+.workexp-card {
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 15px;
+  padding: 28px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(20, 35, 65, 0.04);
+}
+
+.workexp-form-card h2,
+.workexp-card h2 {
+  color: #172033;
+  font-size: 19px;
+  font-weight: 750;
+  margin: 0 0 22px;
+}
+
+.workexp-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.workexp-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #536078;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.workexp-form input,
+.workexp-form select,
+.workexp-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dce3ef;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #172033;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.workexp-form input:focus,
+.workexp-form select:focus,
+.workexp-form textarea:focus {
+  border-color: #2864e8;
+  box-shadow: 0 0 0 3px rgba(40, 100, 232, 0.10);
+}
+
+.workexp-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.workexp-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #536078;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.workexp-checkbox input {
+  width: 17px;
+  height: 17px;
+  accent-color: #2864e8;
+}
+
+.workexp-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* EXPERIENCE RECORDS */
+
+.workexp-list {
+  display: grid;
+  gap: 16px;
+}
+
+.workexp-item {
+  padding: 22px;
+  border: 1px solid #edf1f7;
+  background: #f7f9fd;
+  border-radius: 11px;
+  min-width: 0;
+}
+
+.workexp-item h3 {
+  color: #25334d;
+  font-size: 18px;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.workexp-item p {
+  color: #788397;
+  font-size: 13px;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.workexp-item strong {
+  color: #2864e8;
+}
+
+.workexp-item-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+/* MESSAGES */
+
+.workexp-message {
+  padding: 13px 16px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.workexp-success {
+  background: #e9f8ef;
+  color: #21834b;
+}
+
+.workexp-error {
+  background: #fff0f1;
+  color: #dc3545;
+}
+
+.workexp-empty,
+.workexp-loading {
+  padding: 35px 20px;
+  text-align: center;
+  color: #8791a3;
+  font-size: 14px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .workexp-sidebar {
+    width: 210px;
+    min-width: 210px;
+    padding: 28px 15px;
+  }
+
+  .workexp-main {
+    padding: 30px 25px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .workexp-page {
+    flex-direction: column;
+  }
+
+  .workexp-sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 18px;
+  }
+
+  .workexp-sidebar h2 {
+    margin: 0 0 15px;
+    font-size: 24px;
+  }
+
+  .workexp-sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .workexp-sidebar nav a {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .workexp-home {
+    margin-top: 12px;
+    padding: 8px 12px;
+  }
+
+  .workexp-main {
+    padding: 25px 16px;
+  }
+
+  .workexp-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .workexp-header h1 {
+    font-size: 25px;
+  }
+
+  .workexp-form {
+    grid-template-columns: 1fr;
+  }
+
+  .workexp-form-actions {
+    grid-column: auto;
+  }
+
+  .workexp-form-card,
+  .workexp-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .workexp-sidebar nav a {
+    font-size: 11px;
+    padding: 9px;
+  }
+
+  .workexp-form-card,
+  .workexp-card {
+    padding: 16px;
+  }
+}

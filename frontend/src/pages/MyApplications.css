@@ -1,0 +1,284 @@
+
+/* MY APPLICATIONS PAGE */
+
+.applications-page {
+  min-height: 100vh;
+  padding: 55px 7%;
+  background: #f4f7fc;
+  color: #172033;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.applications-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.applications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.applications-subtitle {
+  color: #2864e8;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.applications-header h1 {
+  font-size: 34px;
+  font-weight: 800;
+  margin: 0 0 10px;
+}
+
+.applications-description {
+  color: #718096;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.applications-count {
+  min-width: 155px;
+  padding: 20px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e6ebf3;
+  border-radius: 14px;
+}
+
+.applications-count span {
+  display: block;
+  color: #2864e8;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.applications-count p {
+  color: #718096;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 5px 0 0;
+}
+
+/* APPLICATION LIST */
+
+.applications-list {
+  display: grid;
+  gap: 20px;
+}
+
+.application-card {
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e7ecf4;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(20, 40, 80, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.application-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(20, 40, 80, 0.08);
+}
+
+.application-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.application-label {
+  color: #2864e8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.application-card h2 {
+  color: #172033;
+  font-size: 21px;
+  font-weight: 750;
+  margin: 10px 0 7px;
+}
+
+.application-date {
+  color: #8490a3;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* STATUS */
+
+.application-status {
+  display: inline-block;
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: #eaf1ff;
+  color: #2864e8;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.application-status.under-review {
+  background: #fff4df;
+  color: #b7791f;
+}
+
+.application-status.shortlisted {
+  background: #e6f8ef;
+  color: #16834b;
+}
+
+.application-status.interview-scheduled {
+  background: #f0eaff;
+  color: #7042b8;
+}
+
+.application-status.selected {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.application-status.rejected {
+  background: #feecec;
+  color: #d14343;
+}
+
+.application-status.withdrawn {
+  background: #edf0f4;
+  color: #64748b;
+}
+
+/* COVER LETTER */
+
+.application-cover-letter {
+  margin-top: 22px;
+  padding: 17px;
+  background: #f7f9fd;
+  border-radius: 10px;
+}
+
+.application-cover-letter h4 {
+  color: #344054;
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.application-cover-letter p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+/* FOOTER */
+
+.application-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 22px;
+  padding-top: 17px;
+  border-top: 1px solid #edf0f5;
+  color: #718096;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.application-resume-link {
+  color: #2864e8;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.application-resume-link:hover {
+  text-decoration: underline;
+}
+
+/* EMPTY / LOADING / ERROR */
+
+.applications-message,
+.applications-empty,
+.applications-error {
+  padding: 45px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e7ecf4;
+  border-radius: 15px;
+  color: #718096;
+}
+
+.applications-empty h2 {
+  color: #172033;
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+
+.applications-empty p {
+  max-width: 480px;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.applications-error button {
+  display: block;
+  margin: 18px auto 0;
+  padding: 10px 20px;
+  background: #2864e8;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+  .applications-page {
+    padding: 35px 18px;
+  }
+
+  .applications-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .applications-header h1 {
+    font-size: 28px;
+  }
+
+  .applications-count {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .application-card {
+    padding: 19px;
+  }
+
+  .application-card-top {
+    flex-direction: column;
+  }
+
+  .application-card h2 {
+    font-size: 19px;
+  }
+
+  .application-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

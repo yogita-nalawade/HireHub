@@ -1,0 +1,291 @@
+
+/* DASHBOARD COMMON STYLES */
+
+.dashboard-page {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fc;
+  color: #172033;
+}
+
+/* SIDEBAR */
+
+.dashboard-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #101b35;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.dashboard-logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 45px;
+}
+
+.dashboard-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dashboard-sidebar nav a,
+.dashboard-home {
+  color: #c4cde0;
+  text-decoration: none;
+  padding: 13px 15px;
+  border-radius: 9px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.dashboard-sidebar nav a:hover,
+.dashboard-sidebar nav a.active {
+  background: #2864e8;
+  color: white;
+}
+
+.dashboard-home {
+  margin-top: auto;
+  background: #1b2a49;
+}
+
+/* MAIN CONTENT */
+
+.dashboard-main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+  color: #172033;
+}
+
+.dashboard-header p {
+  color: #718096;
+  margin: 0;
+}
+
+/* WELCOME SECTION */
+
+.dashboard-welcome {
+  background: linear-gradient(120deg, #2457d6, #5688f5);
+  color: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+}
+
+.dashboard-welcome h2 {
+  font-size: 25px;
+  margin: 0 0 10px;
+}
+
+.dashboard-welcome p {
+  margin: 0;
+  color: #e5edff;
+}
+
+/* STATISTICS CARDS */
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  background: white;
+  padding: 23px;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px rgba(20, 40, 80, 0.06);
+  border: 1px solid #e9edf5;
+}
+
+.stat-card h3 {
+  font-size: 14px;
+  color: #718096;
+  font-weight: 600;
+  margin: 0 0 15px;
+}
+
+.stat-card strong {
+  font-size: 30px;
+  color: #2457d6;
+}
+
+/* UPCOMING INTERVIEWS */
+
+.interviews-section {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(20, 40, 80, 0.05);
+}
+
+.interviews-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.interviews-heading h2 {
+  font-size: 21px;
+  margin: 0;
+}
+
+.interviews-heading span {
+  background: #e8efff;
+  color: #2457d6;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.empty-interviews {
+  background: #f7f9fd;
+  text-align: center;
+  padding: 35px 15px;
+  border-radius: 12px;
+}
+
+.empty-interviews h3 {
+  margin: 0 0 8px;
+}
+
+.empty-interviews p {
+  color: #718096;
+  margin: 0;
+}
+
+.interview-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.interview-card {
+  border: 1px solid #e5eaf3;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.interview-card h3 {
+  margin: 0 0 8px;
+  color: #2457d6;
+}
+
+.interview-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 7px 0;
+}
+
+.interview-status {
+  display: inline-block;
+  background: #e8efff;
+  color: #2457d6;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 10px 10px 0 0;
+}
+
+.interview-card a {
+  display: inline-block;
+  color: #2457d6;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+/* LOADING AND ERROR */
+
+.dashboard-loading,
+.dashboard-error {
+  padding: 50px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.dashboard-error {
+  color: #dc2626;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-page {
+    flex-direction: column;
+  }
+
+  .dashboard-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .dashboard-logo {
+    margin-bottom: 20px;
+  }
+
+  .dashboard-sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .dashboard-home {
+    margin-top: 15px;
+  }
+
+  .dashboard-main {
+    padding: 20px;
+  }
+
+  .interview-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header h1 {
+    font-size: 23px;
+  }
+
+  .dashboard-welcome h2 {
+    font-size: 21px;
+  }
+
+  .interviews-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

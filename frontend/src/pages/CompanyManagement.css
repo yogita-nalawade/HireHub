@@ -1,0 +1,353 @@
+
+.company-page {
+  min-height: 100vh;
+  background: #f4f7fc;
+  color: #172033;
+  padding: 40px 24px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.company-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.company-header {
+  margin-bottom: 30px;
+}
+
+.company-tag {
+  color: #2864e8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.company-header h1 {
+  font-size: 32px;
+  font-weight: 750;
+  margin: 0 0 10px;
+}
+
+.company-header > p:last-child {
+  color: #68758b;
+  font-size: 15px;
+}
+
+.company-message,
+.company-error {
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.company-message {
+  background: #e8f7ee;
+  color: #16733c;
+  border: 1px solid #bce8cb;
+}
+
+.company-error {
+  background: #fff0f0;
+  color: #c53030;
+  border: 1px solid #ffd0d0;
+}
+
+.company-form-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 22px rgba(25, 45, 85, 0.06);
+  margin-bottom: 38px;
+}
+
+.company-form-card h2,
+.company-list-header h2 {
+  font-size: 21px;
+  margin: 0 0 22px;
+}
+
+.company-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.company-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.company-field label {
+  font-size: 14px;
+  font-weight: 650;
+  color: #344054;
+}
+
+.company-field input,
+.company-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dce3ee;
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #172033;
+  background: #ffffff;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.company-field input:focus,
+.company-field textarea:focus {
+  border-color: #2864e8;
+  box-shadow: 0 0 0 3px rgba(40, 100, 232, 0.1);
+}
+
+.company-field textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.company-field input[type='file'] {
+  padding: 10px;
+  background: #f9fbff;
+}
+
+.company-full-width {
+  grid-column: 1 / -1;
+}
+
+.company-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.company-submit-btn,
+.company-cancel-btn,
+.company-edit-btn,
+.company-delete-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.company-submit-btn {
+  background: #2864e8;
+  color: #ffffff;
+}
+
+.company-submit-btn:hover {
+  background: #174fc8;
+}
+
+.company-cancel-btn {
+  background: #edf1f7;
+  color: #344054;
+}
+
+.company-cancel-btn:hover {
+  background: #dfe5ef;
+}
+
+.company-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.company-list-header h2 {
+  margin-bottom: 6px;
+}
+
+.company-list-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #68758b;
+}
+
+.company-list-header span {
+  background: #e8efff;
+  color: #2864e8;
+  padding: 9px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.company-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.company-card {
+  background: #ffffff;
+  padding: 23px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(25, 45, 85, 0.05);
+  border: 1px solid #edf0f6;
+}
+
+.company-card-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.company-logo,
+.company-logo-placeholder {
+  width: 62px;
+  height: 62px;
+  border-radius: 12px;
+  object-fit: contain;
+  background: #f2f5fb;
+  flex-shrink: 0;
+}
+
+.company-logo-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2864e8;
+  font-size: 26px;
+  font-weight: 750;
+}
+
+.company-card-top h3 {
+  font-size: 18px;
+  margin: 0 0 6px;
+}
+
+.company-card-top p {
+  color: #68758b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.company-description {
+  color: #596579;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 45px;
+  overflow-wrap: anywhere;
+}
+
+.company-website {
+  display: inline-block;
+  color: #2864e8;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  margin: 5px 0 15px;
+}
+
+.company-website:hover {
+  text-decoration: underline;
+}
+
+.company-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0f6;
+}
+
+.company-edit-btn {
+  background: #e8efff;
+  color: #2864e8;
+}
+
+.company-edit-btn:hover {
+  background: #d8e4ff;
+}
+
+.company-delete-btn {
+  background: #fff0f0;
+  color: #d33b3b;
+}
+
+.company-delete-btn:hover {
+  background: #ffe0e0;
+}
+
+.company-empty {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 45px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(25, 45, 85, 0.05);
+}
+
+.company-empty h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.company-empty p {
+  color: #68758b;
+  font-size: 14px;
+}
+
+.company-loading {
+  text-align: center;
+  padding: 80px 20px;
+  color: #68758b;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .company-page {
+    padding: 28px 16px;
+  }
+
+  .company-header h1 {
+    font-size: 27px;
+  }
+
+  .company-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .company-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .company-full-width {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .company-form-card {
+    padding: 19px;
+  }
+
+  .company-list-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .company-form-actions {
+    flex-direction: column;
+  }
+
+  .company-submit-btn,
+  .company-cancel-btn {
+    width: 100%;
+  }
+}
